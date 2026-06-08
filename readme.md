@@ -222,10 +222,10 @@ README.md
 
 ---
 
-## Repository 2: Application
+## Repository 2: Application (Maven)
 
 ```text
-application
+https://github.com/minasaeedbasta/mvn-test
 ```
 
 Contents:
@@ -239,10 +239,10 @@ README.md
 
 ---
 
-## Repository 3: GitOps
+## Repository 3: GitOps (ArgoCD)
 
 ```text
-k8s-manifests
+https://github.com/minasaeedbasta/eyouth-argocd
 ```
 
 Contents:
